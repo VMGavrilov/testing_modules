@@ -1,0 +1,59 @@
+# Этап 5. Performance Report
+
+| ФИО | Гаврилов Владислав |
+| :--- | :--- |
+| Группа | РПО/1 |
+| Дисциплина | Поддержка и тестирование программных модулей |
+
+## Цель этапа
+Измерить скорость загрузки, интерактивность и стабильность сайта с помощью DevTools и Lighthouse.
+
+## Инструменты
+- Chrome DevTools → Network / Performance
+- Chrome Lighthouse (DevTools → вкладка Lighthouse)
+
+## Метрики через DevTools
+DevTools → вкладка Network → обновить страницу → смотреть TTFB, DOMContentLoaded, Load Event, FCP, LCP, FID, CLS, всего запросов, общий размер.
+
+| № | Метрика | Теоретическая часть | Практическая часть |
+| :--- | :--- | :--- | :--- |
+| 1 | TTFB (Time To First Byte) | | |
+| 2 | DOMContentLoaded | | |
+| 3 | Load Event | | |
+| 4 | FCP (First Contentful Paint) | | |
+| 5 | LCP (Largest Contentful Paint) | | |
+| 6 | FID (First Input Delay) | | |
+| 7 | CLS (Cumulative Layout Shift) | | |
+| 8 | Всего запросов | | |
+| 9 | Общий размер | | |
+
+## Метрики через Lighthouse
+Lighthouse → Generate Report → выбрать Desktop или Mobile → сохранить все метрики.
+
+| № | Метрика | Теоретическая часть | Практическая часть |
+| :--- | :--- | :--- | :--- |
+| 1 | Performance score | | |
+| 2 | First Contentful Paint (FCP) | | |
+| 3 | Largest Contentful Paint (LCP) | | |
+| 4 | Speed Index | | |
+| 5 | Time to Interactive (TTI) | | |
+| 6 | Total Blocking Time (TBT) | | |
+| 7 | Cumulative Layout Shift (CLS) | | |
+| 8 | Accessibility Score | | |
+| 9 | Best Practices Score | | |
+| 10 | SEO Score | | |
+| 11 | First CPU Idle | | |
+| 12 | Max Potential First Input Delay | | |
+| 13 | Time to First Byte (TTFB) | | |
+| 14 | Server Response Time | | |
+| 15 | First Meaningful Paint (FMP) | | |
+| 16 | Interactive Elements Ready | | |
+| 17 | JavaScript Execution Time | | |
+| 18 | Total Page Size | | |
+| 19 | Number of Requests | | |
+| 20 | Render-Blocking Resources | | |
+
+## Краткий вывод
+- Какие показатели хорошие.
+- Какие показатели требуют оптимизации.
+- Рекомендации по ускорению сайта.
